@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Vamos contar</h1>
+    </header>
+    <section>
+
+        <p>
+            <!--Inicio(Qual o numero o usuario que começar)-->
+            Inicio: <input type="number" name="Ini" id="Ini">
+            <!--Fim(Qual o numero que o usuario que termina)-->
+            Fim: <input type="number" name="Fim" id="Fim">
+            <!--Passo(A diferença para cada numero)-->
+            Passo: <input type="number" name="Passo" id="Passo">
+
+        </p>
+        <div>
+            <!--Botão para fazer a contagem-->
+            <input type="button" value="Calcular" onclick="Calcular()" id="btC">
+        </div>
+        <div>
+            Contando:
+            <p id="cont"></p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy;Cursoemvideo</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
