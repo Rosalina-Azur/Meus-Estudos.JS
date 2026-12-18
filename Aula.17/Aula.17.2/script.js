@@ -13,9 +13,15 @@ var fim = Number(document.getElementById("Fim").value);
 var passo = Number(document.getElementById("Passo").value);
 var cont = document.getElementById("cont");
 var res = "";
-  
-if (passo <= 0){
-    alert("Passo inválido! Passo não pode ser 0!");
+
+if (inicio >= fim) {
+    cont.innerHTML = "O valor do início deve ser menor que o valor do fim!";
+    return;
+} else if (fim  < passo) {
+    cont.innerHTML = "Passo invalido! Passo não poder ser maior ou igual a o valor do fim";
+    return;
+}else if (passo <= 0){
+    cont.innerHTML = "Passo invalido! Passo não poder ser igaul e nem menor que 0";
     return;
 } else if(passo > 0){
    for (var i = inicio; i <= fim; i += passo) {
