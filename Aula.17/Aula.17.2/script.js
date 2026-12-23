@@ -14,14 +14,17 @@ var passo = Number(document.getElementById("Passo").value);
 var cont = document.getElementById("cont");
 var res = "";
 
-if (inicio >= fim) {
+if (inicio == "" || fim == "" || passo == "") {
+    cont.innerHTML = "Por favor, preencha todos os campos!";
+    return;
+} else if (inicio >= fim) {
     cont.innerHTML = "O valor do início deve ser menor que o valor do fim!";
     return;
 } else if (fim  < passo) {
     cont.innerHTML = "Passo invalido! Passo não poder ser maior ou igual a o valor do fim";
     return;
 }else if (passo <= 0){
-    cont.innerHTML = "Passo invalido! Passo não poder ser igaul e nem menor que 0";
+    cont.innerHTML = "Passo invalido! Passo não poder ser igual e nem menor que 0";
     return;
 } else if(passo > 0){
    for (var i = inicio; i <= fim; i += passo) {

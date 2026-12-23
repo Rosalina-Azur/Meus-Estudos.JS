@@ -24,14 +24,14 @@ footer{
 input{
     display: block;
     margin: 10px ;
-    width: 100px;
+    width: 150px;
     color: rgb(171, 192, 156);
     
 }
 div#Par{
     position:absolute;
     top: 100px;
-    right: 100px;
+    right: 400px;
     width: 250px;
     color: rgb(171, 192, 156);
     
