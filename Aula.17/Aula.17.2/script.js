@@ -15,13 +15,13 @@ var cont = document.getElementById("cont");
 var res = "";
 
 if (inicio == "" || fim == "" || passo == "") {
-    cont.innerHTML = "Por favor, preencha todos os campos!";
+    cont.innerHTML = "Por favor, preencha todos os campos corretamente!";
     return;
 } else if (inicio >= fim) {
-    cont.innerHTML = "O valor do início deve ser menor que o valor do fim!";
+    cont.innerHTML = "O valor do fim deve ser maior que o valor do início!";
     return;
 } else if (fim  < passo) {
-    cont.innerHTML = "Passo invalido! Passo não poder ser maior ou igual a o valor do fim";
+    cont.innerHTML = "Passo invalido! Passo não poder ser maior que valor do fim";
     return;
 }else if (passo <= 0){
     cont.innerHTML = "Passo invalido! Passo não poder ser igual e nem menor que 0";
