@@ -13,13 +13,15 @@ var fim = Number(document.getElementById("Fim").value);
 var passo = Number(document.getElementById("Passo").value);
 var cont = document.getElementById("cont");
 var res = "";
+cont.innerHTML = "Contando: <br>";
 
 if (inicio == "" || fim == "" || passo == "") {
     cont.innerHTML = "Por favor, preencha todos os campos corretamente!";
     return;
 } else if (inicio >= fim) {
-    cont.innerHTML = "O valor do fim deve ser maior que o valor do início!";
-    return;
+    for (var i = inicio; i >= fim; i -= passo) {
+        res += i + " \u{1F986} "; // Adiciona o emoji de mão apontando para a direita
+    }
 } else if (fim  < passo) {
     cont.innerHTML = "Passo invalido! Passo não poder ser maior que valor do fim";
     return;
@@ -31,7 +33,7 @@ if (inicio == "" || fim == "" || passo == "") {
     res += i + " \u{1F986} "; // Adiciona o emoji de mão apontando para a direita
    }
 }
-    cont.innerHTML = res;
+    cont.innerHTML += res;
 }
     
 
