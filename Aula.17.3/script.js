@@ -3,7 +3,7 @@ function Gerar () {
     var Tab = document.getElementById('tabuada');
 
     if(Num.value >= 1000000000 || Num.value <= -1000000000){
-        alert('Digite um numero maior que 1 Brilhão negativo ou menor que 1 Bilhão');
+        alert('Digite um numero menor que 1 Bilhão ou maior que 1 Brilhão negativo');
     }else if(Num.value == ''){
         alert('Digite um número para gerar a tabuada');
     }else {
