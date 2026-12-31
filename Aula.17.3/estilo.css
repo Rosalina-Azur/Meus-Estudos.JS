@@ -21,3 +21,21 @@ footer{
     text-align: center;
     font-style: italic;
 }
+select{
+    display: block;
+    margin: 10px auto;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+input{
+    display: block;
+    margin: 10px auto;
+    padding: 5px;
+    width: 150px;
+    color: rgb(171, 192, 156);
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
